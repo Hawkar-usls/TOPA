@@ -73,8 +73,8 @@
         "status": "PASS"
       },
       "openalex": {
-        "error": "HTTPError:HTTP Error 429: Too Many Requests",
-        "status": "UNAVAILABLE"
+        "records": 0,
+        "status": "PASS"
       },
       "query": "three sheet disjunctive csp ep compact representation decomposition lower bound"
     },
@@ -106,8 +106,8 @@
         "status": "PASS"
       },
       "openalex": {
-        "error": "HTTPError:HTTP Error 429: Too Many Requests",
-        "status": "UNAVAILABLE"
+        "records": 2,
+        "status": "PASS"
       },
       "query": "XOR parity constraints knowledge compilation vtree width exact algorithm"
     },
@@ -135,9 +135,9 @@
       "unavailable_queries": 0
     },
     "openalex": {
-      "pass_queries": 4,
-      "records_retrieved": 30,
-      "unavailable_queries": 2
+      "pass_queries": 6,
+      "records_retrieved": 32,
+      "unavailable_queries": 0
     }
   },
   "source_records_sha256": "72c85bffca8cda359b4eed3b14c0369076cce65ec9bb44e9d282ade94de7ebb7",
