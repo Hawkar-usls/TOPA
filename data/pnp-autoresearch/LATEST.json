@@ -1,6 +1,6 @@
 {
   "associative_memory": {
-    "source_commit": "b39a2127bce1c0f1bac6891f19e5473181c88d60",
+    "source_commit": "14dcdd950bb0c30938b5d787546e74c52e278c3a",
     "url": "https://raw.githubusercontent.com/Hawkar-usls/iNaiHR/janus/fundamentum-associative-memory/data/fundamentum-associative/ASSOCIATIONS.json"
   },
   "authority": {
@@ -12,12 +12,12 @@
   "autoreserch_active": true,
   "claim_ceiling": "DISCOVERY_AND_CANDIDATE_RELATIONS_ONLY__NO_PNP_CLAIM_PROMOTION",
   "corpus_merge_policy": "APPEND_MERGE_HARD_DEDUPE__EMPTY_CYCLE_DOES_NOT_ERASE_HISTORY",
-  "duplicate_cycle_record_count": 88,
+  "duplicate_cycle_record_count": 77,
   "keymaster_forge": {
-    "cycle_count": 350,
+    "cycle_count": 351,
     "query_grants_authority": false,
     "query_is_evidence": false,
-    "state_sha256": "1a248bbfc927f1efb56df1570ba99e0bac9614645e6b722fe65a67ea657c3207",
+    "state_sha256": "9b93f154f3505f6615cb5e2170a988d0cf614346d7e7a85ec3515da7735cca24",
     "status": "SEARCHED_NO_NOVEL_FALLBACK_CANDIDATE",
     "target": {
       "barrier_penalty": 4,
@@ -52,8 +52,8 @@
     },
     "url": "https://raw.githubusercontent.com/Hawkar-usls/Janus-Demiurge/janus/autonomous-keymaster-lockpick/janus_model/autonomous-keymaster/KEYMASTER_AUTONOMOUS_FORGE_LATEST.json"
   },
-  "new_cycle_record_count": 0,
-  "novel_cycle_record_count": 0,
+  "new_cycle_record_count": 1,
+  "novel_cycle_record_count": 1,
   "prior_record_count": 178,
   "query_receipts": [
     {
@@ -95,8 +95,8 @@
         "status": "PASS"
       },
       "openalex": {
-        "records": 10,
-        "status": "PASS"
+        "error": "HTTPError:HTTP Error 429: Too Many Requests",
+        "status": "UNAVAILABLE"
       },
       "query": "multilinear monomial read twice Pi Sigma 3 Pi 2 algorithm"
     },
@@ -125,8 +125,8 @@
   ],
   "query_rotation": "ADAPTIVE_BY_FORGE_CYCLE",
   "query_seed_count": 6,
-  "record_count": 178,
-  "retrieved_cycle_record_count": 88,
+  "record_count": 179,
+  "retrieved_cycle_record_count": 78,
   "schema": "janus.topa.pnp_autoresearch_cycle.v3",
   "source_health": {
     "crossref": {
@@ -135,25 +135,25 @@
       "unavailable_queries": 0
     },
     "openalex": {
-      "pass_queries": 6,
-      "records_retrieved": 32,
-      "unavailable_queries": 0
+      "pass_queries": 5,
+      "records_retrieved": 22,
+      "unavailable_queries": 1
     }
   },
-  "source_records_sha256": "7ab1787308e5e807f0b58088f7a44124ed3bb61deffb47ba3c94241716afa358",
+  "source_records_sha256": "9c9c5cefa344c16a0e6756c7a3053bb4b0015687fd27893b482d26440e38b423",
   "spider_receipt": {
-    "documents": 178,
+    "documents": 179,
     "edges": 0,
     "laws": [
       "GRAPH_EDGE_IS_NOT_CAUSATION",
       "DISCOVERY_METADATA_IS_NOT_PROOF",
       "REPEATED_SAME_SOURCE_IS_NOT_INDEPENDENT_WITNESS"
     ],
-    "nodes": 178,
+    "nodes": 179,
     "promotion_rule": "NO_AUTOMATIC_SCIENTIFIC_PROMOTION_FROM_DISCOVERY",
     "schema": "hawkar.topa.spider.receipt.v1",
     "status": "PASS"
   },
-  "status": "PASS_STALLED_NO_NOVEL_SOURCES",
+  "status": "PASS_NOVEL_SOURCES_ADDED",
   "targeted_query_count": 6
 }
