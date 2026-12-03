@@ -177,3 +177,9 @@
 {"id":"paper:176","provider":"OPENALEX","source_url":"https://openalex.org/W4291996570","title":"Markov chains and random fields (preliminary version)"}
 {"id":"paper:177","provider":"OPENALEX","source_url":"https://openalex.org/W7203526320","title":"Domain-Driven Approaches for Constrained Counting and Sampling"}
 {"id":"paper:178","provider":"OPENALEX","source_url":"https://doi.org/10.1017/fms.2026.10314","title":"Number of independent transversals in multipartite graphs"}
+{"id":"paper:179","provider":"OPENALEX","source_url":"https://doi.org/10.5281/zenodo.22394454","title":"Relational Anchors for Quantum Subsystem Identification: Quadratic Obstructions, Cubic Gauge Collapse, and Robust Rigidity"}
+{"id":"paper:180","provider":"OPENALEX","source_url":"https://doi.org/10.5281/zenodo.22090115","title":"Genus Ranges and Extremal Rotation Counts of Rigid 4-Regular Graphs"}
+{"id":"paper:181","provider":"OPENALEX","source_url":"https://openalex.org/W7242346263","title":"On the fundamentals of gradient-based SAT solvers"}
+{"id":"paper:182","provider":"OPENALEX","source_url":"https://doi.org/10.5281/zenodo.22829447","title":"The Descent Before the Algorithm: Can Polynomial-Rank Exact Descent Provide a Structural Route from Arbitrary 3-SAT to P = NP?"}
+{"id":"paper:183","provider":"OPENALEX","source_url":"https://doi.org/10.5281/zenodo.22699349","title":"The Derived Decomposition Hypothesis For P vs NP: Can Polynomial Semantic Closure Reveal Routing Coordinates Hidden from Source Structure?"}
+{"id":"paper:184","provider":"OPENALEX","source_url":"https://doi.org/10.5281/zenodo.24695218","title":"ACPOG: A Lean 4 Verified Algebraic Proof System for Exact Model Counting"}
