@@ -1,0 +1,80 @@
+{
+  "id": "CAPSULE_R1_OBSERVATION",
+  "source": "user supplied two recordings; private bytes not published",
+  "source_sha256": [
+    "e7c3015240b6561ff96d29ab7c13d1628c969349c43b651436c7c6eba5507db7",
+    "a7a068bf8cd364eddbd869959df71da396f6bf71eae65fb77b7559d5548a6cb1"
+  ],
+  "reported_frames": [
+    2629,
+    3293
+  ],
+  "method": "268x480 thumbnails, manually selected ROI, yellow contrast (R+G)/2-B, Gaussian 9x9, largest connected component, threshold interpolation between p10 and p95 at 0.4/0.5/0.6",
+  "selected_frames": 8,
+  "measurements": 24,
+  "mid_threshold_unclipped": [
+    {
+      "video": 1,
+      "t": 32,
+      "w": 85,
+      "h": 79,
+      "fill": 0.831
+    },
+    {
+      "video": 1,
+      "t": 64,
+      "w": 122,
+      "h": 120,
+      "fill": 0.861
+    },
+    {
+      "video": 1,
+      "t": 84,
+      "w": 108,
+      "h": 115,
+      "fill": 0.794
+    },
+    {
+      "video": 2,
+      "t": 52,
+      "w": 105,
+      "h": 136,
+      "fill": 0.73
+    },
+    {
+      "video": 2,
+      "t": 56,
+      "w": 103,
+      "h": 170,
+      "fill": 0.734
+    },
+    {
+      "video": 2,
+      "t": 92,
+      "w": 85,
+      "h": 113,
+      "fill": 0.775
+    }
+  ],
+  "excluded_mid_threshold": [
+    {
+      "video": 2,
+      "t": 60,
+      "reason": "ROI boundary"
+    },
+    {
+      "video": 2,
+      "t": 88,
+      "reason": "ROI boundary"
+    }
+  ],
+  "limitations": [
+    "selected frames only; no full-rate track",
+    "no calibrated physical source position",
+    "no homography established",
+    "depth and medium unknown",
+    "not a training truth label"
+  ],
+  "scientific_verdict": "HOLD",
+  "raw_media_publication": false
+}

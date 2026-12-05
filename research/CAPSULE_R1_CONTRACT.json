@@ -1,0 +1,27 @@
+{
+  "id": "RETINA_CAPSULE_R1",
+  "canonical": "TOPA tools/topa_retina_capsule.py",
+  "consumer": "COSMOS via existing .janus/RETINA_VIDEO_LINK.json reference architecture; new consumer binding pending",
+  "geometry": [
+    "source",
+    "field",
+    "observation"
+  ],
+  "implemented": [
+    "ROI segmentation",
+    "bright subset centroid",
+    "registration helper",
+    "trajectory model comparison",
+    "synthetic convolution ambiguity",
+    "held-out trajectory prediction"
+  ],
+  "pending": [
+    "automatic source tracking",
+    "real registration",
+    "3D field and medium reconstruction",
+    "independent blind validation",
+    "native organ invocation"
+  ],
+  "authority": "HOLD",
+  "paid_provider": false
+}
