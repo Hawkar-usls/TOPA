@@ -1,0 +1,44 @@
+{
+  "schema": "JANUS.RETINA.CAPSULE.R2.PRIVATE_CENSUS",
+  "status": "FULL_DECODE__IMAGE_PROXIES_ONLY",
+  "method": {
+    "resolution": [
+      134,
+      240
+    ],
+    "neutral": "mean BGR > 240, channel range < 35, component >=4 pixels",
+    "yellow": "(R+G)/2-B >30 and mean >100, component >=4 pixels",
+    "registration": "every 30 decoded frames, LK roundtrip <1px, RANSAC threshold 1.5px, >=12 inliers, >=70% inliers, convex hull >=8% frame; bright masks dilated 7px",
+    "environment": "assistant isolated container, OpenCV 4.13.0",
+    "replay": "tools/capsule_private_scan.py; raw private files required; exact script not yet CI replayed"
+  },
+  "records": [
+    {
+      "sha256": "e7c3015240b6561ff96d29ab7c13d1628c969349c43b651436c7c6eba5507db7",
+      "decoded_frames": 2629,
+      "bright_neutral_proxy_frames": 1251,
+      "yellow_proxy_frames": 2473,
+      "both_proxy_frames": 1170,
+      "sample_registration_pairs": 87,
+      "accepted_background_registration_pairs": 2
+    },
+    {
+      "sha256": "a7a068bf8cd364eddbd869959df71da396f6bf71eae65fb77b7559d5548a6cb1",
+      "decoded_frames": 3293,
+      "bright_neutral_proxy_frames": 1597,
+      "yellow_proxy_frames": 3239,
+      "both_proxy_frames": 1596,
+      "sample_registration_pairs": 109,
+      "accepted_background_registration_pairs": 2
+    }
+  ],
+  "limits": [
+    "color proxy not physical source identity",
+    "no validated persistent trajectories",
+    "registration coverage 4/196, common glass plane unverified",
+    "no physical gain or depth estimate",
+    "not independent real-world evidence"
+  ],
+  "scientific_verdict": "HOLD",
+  "raw_media_publication": false
+}
