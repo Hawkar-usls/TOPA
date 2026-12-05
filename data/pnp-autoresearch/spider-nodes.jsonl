@@ -186,3 +186,4 @@
 {"id":"paper:185","provider":"OPENALEX","source_url":"https://doi.org/10.5281/zenodo.20560550","title":"The Complete GTE Framework: Standard Model, Gravity, Quantum Mechanics, and Cosmology from Phi_MDL"}
 {"id":"paper:186","provider":"OPENALEX","source_url":"https://doi.org/10.48550/arxiv.2612.02804","title":"On the fundamentals of gradient-based SAT solvers"}
 {"id":"paper:187","provider":"OPENALEX","source_url":"https://doi.org/10.5281/zenodo.22820628","title":"The Certificate Before the Quotient: Can Reverse Recursion Discover SAT Structure Before It Becomes Search?"}
+{"id":"paper:188","provider":"CROSSREF","source_url":"https://doi.org/10.1007/s00224-020-10007-8","title":"On Tseitin Formulas, Read-Once Branching Programs and Treewidth"}
