@@ -1,0 +1,60 @@
+name: TOPA R1.9 resident habitat evolution
+on:
+  pull_request:
+    types: [synchronize]
+    branches: [main]
+    paths:
+      - 'research/demiurge-residence/habitat_evolution_r19.py'
+      - '.github/workflows/habitat-evolution-r19.yml'
+permissions:
+  contents: read
+concurrency:
+  group: topa-habitat-evolution-r19
+  cancel-in-progress: false
+jobs:
+  candidate:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'research/demiurge-agent-residency-r1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/demiurge-residence/
+            research/mathematics/p-vs-np/akinator_pf3_syntactic_shannon_probe.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 9c0d8adae171ec91317e33b6a95e3d0de3db9a96
+          path: _demiurge
+          persist-credentials: false
+          sparse-checkout: |
+            janus_genesis/agent.py
+            janus_genesis/inventory.py
+            research/ancestral/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.18'
+      - uses: actions/cache/restore@v4
+        id: restore
+        with:
+          path: .janus-organ-residence/state.json
+          key: demiurge-topa-residence-r1-48265249222-3.11.18-d487aa18945bcfd386499643747d9eabf4e3b50729d2e132f1c4c344181233fc
+          fail-on-cache-miss: true
+      - name: Wake existing agent and evaluate candidate local improvement
+        env:
+          HIT: ${{ steps.restore.outputs.cache-hit }}
+        run: |
+          test "$HIT" = true
+          test "$(git -C _demiurge rev-parse HEAD)" = 9c0d8adae171ec91317e33b6a95e3d0de3db9a96
+          python research/demiurge-residence/habitat_evolution_r19.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: topa-habitat-evolution-candidate
+          path: |
+            habitat-evolution-report.json
+            habitat-candidate.json
+          retention-days: 7
