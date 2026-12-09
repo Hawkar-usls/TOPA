@@ -1,0 +1,110 @@
+name: TOPA R1 Demiurge agent residency and finite research
+on:
+  pull_request:
+    types: [opened]
+    branches: [main]
+    paths:
+      - 'research/demiurge-residence/**'
+      - '.github/workflows/demiurge-agent-residency-r1.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: demiurge-agent-residency-r1
+  cancel-in-progress: false
+jobs:
+  residence:
+    if: github.run_attempt == 1 && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'research/demiurge-agent-residency-r1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      digest: ${{ steps.train.outputs.digest }}
+      python: ${{ steps.py.outputs.python-version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/demiurge-residence/
+            research/mathematics/p-vs-np/akinator_pf3_syntactic_shannon_probe.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 9c0d8adae171ec91317e33b6a95e3d0de3db9a96
+          path: _demiurge
+          persist-credentials: false
+          sparse-checkout: |
+            janus_genesis/agent.py
+            janus_genesis/inventory.py
+            research/ancestral/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        id: py
+        with:
+          python-version: '3.11'
+      - name: Admit source agent and train bounded TOPA policy
+        id: train
+        run: |
+          test "$(git -C _demiurge rev-parse HEAD)" = 9c0d8adae171ec91317e33b6a95e3d0de3db9a96
+          python research/demiurge-residence/residence.py seed
+          echo "digest=$(sha256sum .janus-organ-residence/state.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      - name: Guard local cache quota
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          usage=$(gh api "repos/$GITHUB_REPOSITORY/actions/cache/usage" --jq .active_caches_size_in_bytes)
+          size=$(du -sb .janus-organ-residence | cut -f1)
+          [[ "$usage" =~ ^[0-9]+$ ]]
+          test "$size" -lt 1000000
+          test "$((usage+size+1000000))" -le 9000000000
+      - uses: actions/cache/save@v4
+        with:
+          path: .janus-organ-residence/state.json
+          key: demiurge-topa-residence-r1-${{ github.run_id }}-${{ steps.py.outputs.python-version }}-${{ steps.train.outputs.digest }}
+  wake:
+    needs: residence
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/demiurge-residence/
+            research/mathematics/p-vs-np/akinator_pf3_syntactic_shannon_probe.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Hawkar-usls/Janus-Demiurge
+          ref: 9c0d8adae171ec91317e33b6a95e3d0de3db9a96
+          path: _demiurge
+          persist-credentials: false
+          sparse-checkout: |
+            janus_genesis/agent.py
+            janus_genesis/inventory.py
+            research/ancestral/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ needs.residence.outputs.python }}
+      - run: test ! -e .janus-organ-residence/state.json
+      - uses: actions/cache/restore@v4
+        id: cache
+        with:
+          path: .janus-organ-residence/state.json
+          key: demiurge-topa-residence-r1-${{ github.run_id }}-${{ needs.residence.outputs.python }}-${{ needs.residence.outputs.digest }}
+          fail-on-cache-miss: true
+      - name: Restore resident and independently replay finite holdout
+        env:
+          DIGEST: ${{ needs.residence.outputs.digest }}
+          HIT: ${{ steps.cache.outputs.cache-hit }}
+        run: |
+          test "$HIT" = true
+          python research/demiurge-residence/residence.py restore "$DIGEST"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: topa-demiurge-residence-receipt
+          path: topa-residence-report.json
+          retention-days: 7
