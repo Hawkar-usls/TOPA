@@ -14,10 +14,10 @@
   "corpus_merge_policy": "APPEND_MERGE_HARD_DEDUPE__EMPTY_CYCLE_DOES_NOT_ERASE_HISTORY",
   "duplicate_cycle_record_count": 90,
   "keymaster_forge": {
-    "cycle_count": 376,
+    "cycle_count": 377,
     "query_grants_authority": false,
     "query_is_evidence": false,
-    "state_sha256": "06509dae5e56bcffb6c52d25423985e9d07ca051a73cde0e6721f5c52b98c8c0",
+    "state_sha256": "9e91103910887050bc5d1f51874c8d5567015df73f84dcad882f05f47ca1c643",
     "status": "SEARCHED_NO_NOVEL_FALLBACK_CANDIDATE",
     "target": {
       "barrier_penalty": 4,
@@ -52,8 +52,8 @@
     },
     "url": "https://raw.githubusercontent.com/Hawkar-usls/Janus-Demiurge/janus/autonomous-keymaster-lockpick/janus_model/autonomous-keymaster/KEYMASTER_AUTONOMOUS_FORGE_LATEST.json"
   },
-  "new_cycle_record_count": 0,
-  "novel_cycle_record_count": 0,
+  "new_cycle_record_count": 1,
+  "novel_cycle_record_count": 1,
   "prior_record_count": 191,
   "query_receipts": [
     {
@@ -106,7 +106,7 @@
         "status": "PASS"
       },
       "openalex": {
-        "records": 4,
+        "records": 5,
         "status": "PASS"
       },
       "query": "XOR parity constraints knowledge compilation vtree width exact algorithm"
@@ -125,8 +125,8 @@
   ],
   "query_rotation": "ADAPTIVE_BY_FORGE_CYCLE",
   "query_seed_count": 6,
-  "record_count": 191,
-  "retrieved_cycle_record_count": 90,
+  "record_count": 192,
+  "retrieved_cycle_record_count": 91,
   "schema": "janus.topa.pnp_autoresearch_cycle.v3",
   "source_health": {
     "crossref": {
@@ -136,24 +136,24 @@
     },
     "openalex": {
       "pass_queries": 6,
-      "records_retrieved": 34,
+      "records_retrieved": 35,
       "unavailable_queries": 0
     }
   },
-  "source_records_sha256": "53de7c49942ec1a70d6a052728a0b4e2b444ef7fba5a85581ef14bdb8fd2618c",
+  "source_records_sha256": "0b70ddd963b08b5a51525e26d6cec347dd48b95201fb8dea4f2f0269865df899",
   "spider_receipt": {
-    "documents": 191,
+    "documents": 192,
     "edges": 0,
     "laws": [
       "GRAPH_EDGE_IS_NOT_CAUSATION",
       "DISCOVERY_METADATA_IS_NOT_PROOF",
       "REPEATED_SAME_SOURCE_IS_NOT_INDEPENDENT_WITNESS"
     ],
-    "nodes": 191,
+    "nodes": 192,
     "promotion_rule": "NO_AUTOMATIC_SCIENTIFIC_PROMOTION_FROM_DISCOVERY",
     "schema": "hawkar.topa.spider.receipt.v1",
     "status": "PASS"
   },
-  "status": "PASS_STALLED_NO_NOVEL_SOURCES",
+  "status": "PASS_NOVEL_SOURCES_ADDED",
   "targeted_query_count": 6
 }
