@@ -14,10 +14,10 @@
   "corpus_merge_policy": "APPEND_MERGE_HARD_DEDUPE__EMPTY_CYCLE_DOES_NOT_ERASE_HISTORY",
   "duplicate_cycle_record_count": 91,
   "keymaster_forge": {
-    "cycle_count": 400,
+    "cycle_count": 401,
     "query_grants_authority": false,
     "query_is_evidence": false,
-    "state_sha256": "763d73e7df787f2111a07b127c9f7d301c99393938202288b8b348bfdd18c225",
+    "state_sha256": "e51ed50db76c660218cb47ed36ee9a3723db511d35bcbd26782c769c9db83f63",
     "status": "SEARCHED_NO_NOVEL_FALLBACK_CANDIDATE",
     "target": {
       "barrier_penalty": 4,
