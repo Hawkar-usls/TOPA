@@ -12,12 +12,12 @@
   "autoreserch_active": true,
   "claim_ceiling": "DISCOVERY_AND_CANDIDATE_RELATIONS_ONLY__NO_PNP_CLAIM_PROMOTION",
   "corpus_merge_policy": "APPEND_MERGE_HARD_DEDUPE__EMPTY_CYCLE_DOES_NOT_ERASE_HISTORY",
-  "duplicate_cycle_record_count": 91,
+  "duplicate_cycle_record_count": 90,
   "keymaster_forge": {
-    "cycle_count": 404,
+    "cycle_count": 405,
     "query_grants_authority": false,
     "query_is_evidence": false,
-    "state_sha256": "4e91d0c3b1991905691c0271913fe46e5a94d9fed3a49ccdea35683b42379c10",
+    "state_sha256": "017c73d7fdaf4a0c1f2b9270e8abcd98e55eecb42f463e98d47a44f3514515c1",
     "status": "SEARCHED_NO_NOVEL_FALLBACK_CANDIDATE",
     "target": {
       "barrier_penalty": 4,
@@ -69,7 +69,7 @@
     },
     {
       "crossref": {
-        "records": 10,
+        "records": 9,
         "status": "PASS"
       },
       "openalex": {
@@ -126,12 +126,12 @@
   "query_rotation": "ADAPTIVE_BY_FORGE_CYCLE",
   "query_seed_count": 6,
   "record_count": 193,
-  "retrieved_cycle_record_count": 91,
+  "retrieved_cycle_record_count": 90,
   "schema": "janus.topa.pnp_autoresearch_cycle.v3",
   "source_health": {
     "crossref": {
       "pass_queries": 6,
-      "records_retrieved": 60,
+      "records_retrieved": 59,
       "unavailable_queries": 0
     },
     "openalex": {
