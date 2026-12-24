@@ -1,0 +1,7 @@
+{
+  "origin_run": "48264971185",
+  "origin_commit": "3efc8002bd631a5bf8223029d4dd4ba08531090f",
+  "packet_sha256": "51310ea1ff72e63a44d3d9285e7b3d522f914d0fb838baf4e190d3f8ea954469",
+  "transport": "authorized connector relay of exact synthetic runner log; not autonomous",
+  "source_code_commit": "9c0d8adae171ec91317e33b6a95e3d0de3db9a96"
+}
