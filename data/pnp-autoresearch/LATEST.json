@@ -1,6 +1,6 @@
 {
   "associative_memory": {
-    "source_commit": "7fac549a6673668da3469bfca0efd2109fff158d",
+    "source_commit": "52afe0ad0b92be3d4dc39c5c0871aef6e8f4bc01",
     "url": "https://raw.githubusercontent.com/Hawkar-usls/iNaiHR/janus/fundamentum-associative-memory/data/fundamentum-associative/ASSOCIATIONS.json"
   },
   "authority": {
@@ -12,12 +12,12 @@
   "autoreserch_active": true,
   "claim_ceiling": "DISCOVERY_AND_CANDIDATE_RELATIONS_ONLY__NO_PNP_CLAIM_PROMOTION",
   "corpus_merge_policy": "APPEND_MERGE_HARD_DEDUPE__EMPTY_CYCLE_DOES_NOT_ERASE_HISTORY",
-  "duplicate_cycle_record_count": 91,
+  "duplicate_cycle_record_count": 82,
   "keymaster_forge": {
-    "cycle_count": 410,
+    "cycle_count": 411,
     "query_grants_authority": false,
     "query_is_evidence": false,
-    "state_sha256": "63df9ef34d53d8f6c9d3c73e06b71ceb08c7429b0c6389ebafca8b0de2b45c84",
+    "state_sha256": "35b10a44607f04f627913b5abce5d76c1a6b4fa1434943681a4e79ce93e03544",
     "status": "SEARCHED_NO_NOVEL_FALLBACK_CANDIDATE",
     "target": {
       "barrier_penalty": 4,
@@ -58,8 +58,8 @@
   "query_receipts": [
     {
       "crossref": {
-        "records": 10,
-        "status": "PASS"
+        "error": "TimeoutError:The read operation timed out",
+        "status": "UNAVAILABLE"
       },
       "openalex": {
         "records": 0,
@@ -126,13 +126,13 @@
   "query_rotation": "ADAPTIVE_BY_FORGE_CYCLE",
   "query_seed_count": 6,
   "record_count": 193,
-  "retrieved_cycle_record_count": 91,
+  "retrieved_cycle_record_count": 82,
   "schema": "janus.topa.pnp_autoresearch_cycle.v3",
   "source_health": {
     "crossref": {
-      "pass_queries": 6,
-      "records_retrieved": 60,
-      "unavailable_queries": 0
+      "pass_queries": 5,
+      "records_retrieved": 50,
+      "unavailable_queries": 1
     },
     "openalex": {
       "pass_queries": 6,
