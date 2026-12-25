@@ -12,12 +12,12 @@
   "autoreserch_active": true,
   "claim_ceiling": "DISCOVERY_AND_CANDIDATE_RELATIONS_ONLY__NO_PNP_CLAIM_PROMOTION",
   "corpus_merge_policy": "APPEND_MERGE_HARD_DEDUPE__EMPTY_CYCLE_DOES_NOT_ERASE_HISTORY",
-  "duplicate_cycle_record_count": 64,
+  "duplicate_cycle_record_count": 68,
   "keymaster_forge": {
-    "cycle_count": 414,
+    "cycle_count": 415,
     "query_grants_authority": false,
     "query_is_evidence": false,
-    "state_sha256": "74ad243bc6ecbd9ed41065f68c5e9e4a85f2f44a19b845087fc118a72136e7c6",
+    "state_sha256": "29a358edba3d7faa09c845cb44728515e63a2a762c99cd3290d53bdbaef4237e",
     "status": "SEARCHED_NO_NOVEL_FALLBACK_CANDIDATE",
     "target": {
       "barrier_penalty": 4,
@@ -62,8 +62,8 @@
         "status": "PASS"
       },
       "openalex": {
-        "error": "HTTPError:HTTP Error 429: Too Many Requests",
-        "status": "UNAVAILABLE"
+        "records": 0,
+        "status": "PASS"
       },
       "query": "three sheet disjunctive csp ep compact representation exact polynomial algorithm"
     },
@@ -84,8 +84,8 @@
         "status": "PASS"
       },
       "openalex": {
-        "error": "HTTPError:HTTP Error 429: Too Many Requests",
-        "status": "UNAVAILABLE"
+        "records": 10,
+        "status": "PASS"
       },
       "query": "independent transversal maximum degree two partitioned graph algorithm"
     },
@@ -106,8 +106,8 @@
         "status": "PASS"
       },
       "openalex": {
-        "records": 5,
-        "status": "PASS"
+        "error": "HTTPError:HTTP Error 429: Too Many Requests",
+        "status": "UNAVAILABLE"
       },
       "query": "XOR parity constraints knowledge compilation vtree width exact algorithm"
     },
@@ -126,7 +126,7 @@
   "query_rotation": "ADAPTIVE_BY_FORGE_CYCLE",
   "query_seed_count": 6,
   "record_count": 193,
-  "retrieved_cycle_record_count": 64,
+  "retrieved_cycle_record_count": 68,
   "schema": "janus.topa.pnp_autoresearch_cycle.v3",
   "source_health": {
     "crossref": {
@@ -135,12 +135,12 @@
       "unavailable_queries": 0
     },
     "openalex": {
-      "pass_queries": 1,
-      "records_retrieved": 5,
-      "unavailable_queries": 5
+      "pass_queries": 2,
+      "records_retrieved": 10,
+      "unavailable_queries": 4
     }
   },
-  "source_records_sha256": "046a520061b4b05cfde2991f6204e4184c42e52b62817d0f573774306c89e124",
+  "source_records_sha256": "0b4c21d7df6e40ed0202e7600dc858857f68c9505c810567806a032160e5673b",
   "spider_receipt": {
     "documents": 193,
     "edges": 0,
