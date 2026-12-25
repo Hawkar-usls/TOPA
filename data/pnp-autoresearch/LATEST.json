@@ -1,6 +1,6 @@
 {
   "associative_memory": {
-    "source_commit": "bf58b944a48f60339a291a0a7ed96032333b4470",
+    "source_commit": "bd9727c6fcf2465a657d7325b5ef1f69b4dcd807",
     "url": "https://raw.githubusercontent.com/Hawkar-usls/iNaiHR/janus/fundamentum-associative-memory/data/fundamentum-associative/ASSOCIATIONS.json"
   },
   "authority": {
@@ -14,10 +14,10 @@
   "corpus_merge_policy": "APPEND_MERGE_HARD_DEDUPE__EMPTY_CYCLE_DOES_NOT_ERASE_HISTORY",
   "duplicate_cycle_record_count": 91,
   "keymaster_forge": {
-    "cycle_count": 416,
+    "cycle_count": 417,
     "query_grants_authority": false,
     "query_is_evidence": false,
-    "state_sha256": "8320b4ccf565d10766268b66280a4bf25a3853b680a5afe546738a84db36544e",
+    "state_sha256": "09e6ed14222e754d05c7b55dd80fa554bd81b8be2776e3dc595f1ff3ffd5a3d9",
     "status": "SEARCHED_NO_NOVEL_FALLBACK_CANDIDATE",
     "target": {
       "barrier_penalty": 4,
