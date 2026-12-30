@@ -191,3 +191,5 @@
 {"id":"paper:190","provider":"OPENALEX","source_url":"https://doi.org/10.5281/zenodo.24874759","title":"Discovering Narrow Tensor Trees for Binary Cubics"}
 {"id":"paper:191","provider":"OPENALEX","source_url":"https://doi.org/10.5281/zenodo.25143636","title":"A Finite-Domain Dichotomy for Unrestricted CPOG and Proof-Complexity Separations for Exact Model Counting"}
 {"id":"paper:192","provider":"OPENALEX","source_url":"https://doi.org/10.5281/zenodo.25446062","title":"Exponential lower bounds for circuits of unions and XOR-sums"}
+{"id":"paper:193","provider":"CROSSREF","source_url":"https://doi.org/10.1002/jgt.70162","title":"An Upper Bound on the Independent Domination Number in Terms of Order and Size for Graphs of Bounded Maximum Degree"}
+{"id":"paper:194","provider":"OPENALEX","source_url":"https://doi.org/10.48550/arxiv.2612.43644","title":"Partitioning graphs of large maximum degree into odd induced forests"}

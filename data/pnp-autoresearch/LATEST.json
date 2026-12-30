@@ -12,12 +12,12 @@
   "autoreserch_active": true,
   "claim_ceiling": "DISCOVERY_AND_CANDIDATE_RELATIONS_ONLY__NO_PNP_CLAIM_PROMOTION",
   "corpus_merge_policy": "APPEND_MERGE_HARD_DEDUPE__EMPTY_CYCLE_DOES_NOT_ERASE_HISTORY",
-  "duplicate_cycle_record_count": 91,
+  "duplicate_cycle_record_count": 89,
   "keymaster_forge": {
-    "cycle_count": 434,
+    "cycle_count": 435,
     "query_grants_authority": false,
     "query_is_evidence": false,
-    "state_sha256": "417949dab6c4fd56d2a75ecfb8472e4b08b47d0382c047728abe84e3293e0ab0",
+    "state_sha256": "7de098289b8db3946e91667487348164ce99e9a725102ad48f0a37d557253cc5",
     "status": "SEARCHED_NO_NOVEL_FALLBACK_CANDIDATE",
     "target": {
       "barrier_penalty": 4,
@@ -52,8 +52,8 @@
     },
     "url": "https://raw.githubusercontent.com/Hawkar-usls/Janus-Demiurge/janus/autonomous-keymaster-lockpick/janus_model/autonomous-keymaster/KEYMASTER_AUTONOMOUS_FORGE_LATEST.json"
   },
-  "new_cycle_record_count": 0,
-  "novel_cycle_record_count": 0,
+  "new_cycle_record_count": 2,
+  "novel_cycle_record_count": 2,
   "prior_record_count": 193,
   "query_receipts": [
     {
@@ -62,8 +62,8 @@
         "status": "PASS"
       },
       "openalex": {
-        "records": 0,
-        "status": "PASS"
+        "error": "HTTPError:HTTP Error 429: Too Many Requests",
+        "status": "UNAVAILABLE"
       },
       "query": "three sheet disjunctive csp ep compact representation exact polynomial algorithm"
     },
@@ -125,7 +125,7 @@
   ],
   "query_rotation": "ADAPTIVE_BY_FORGE_CYCLE",
   "query_seed_count": 6,
-  "record_count": 193,
+  "record_count": 195,
   "retrieved_cycle_record_count": 91,
   "schema": "janus.topa.pnp_autoresearch_cycle.v3",
   "source_health": {
@@ -135,25 +135,25 @@
       "unavailable_queries": 0
     },
     "openalex": {
-      "pass_queries": 6,
+      "pass_queries": 5,
       "records_retrieved": 35,
-      "unavailable_queries": 0
+      "unavailable_queries": 1
     }
   },
-  "source_records_sha256": "0b4c21d7df6e40ed0202e7600dc858857f68c9505c810567806a032160e5673b",
+  "source_records_sha256": "6c60a75983b061cba94be052777be489a4ca03a4d9f55d2b6a0d40fff93b4a3c",
   "spider_receipt": {
-    "documents": 193,
+    "documents": 195,
     "edges": 0,
     "laws": [
       "GRAPH_EDGE_IS_NOT_CAUSATION",
       "DISCOVERY_METADATA_IS_NOT_PROOF",
       "REPEATED_SAME_SOURCE_IS_NOT_INDEPENDENT_WITNESS"
     ],
-    "nodes": 193,
+    "nodes": 195,
     "promotion_rule": "NO_AUTOMATIC_SCIENTIFIC_PROMOTION_FROM_DISCOVERY",
     "schema": "hawkar.topa.spider.receipt.v1",
     "status": "PASS"
   },
-  "status": "PASS_STALLED_NO_NOVEL_SOURCES",
+  "status": "PASS_NOVEL_SOURCES_ADDED",
   "targeted_query_count": 6
 }
