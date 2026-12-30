@@ -12,7 +12,7 @@
   "autoreserch_active": true,
   "claim_ceiling": "DISCOVERY_AND_CANDIDATE_RELATIONS_ONLY__NO_PNP_CLAIM_PROMOTION",
   "corpus_merge_policy": "APPEND_MERGE_HARD_DEDUPE__EMPTY_CYCLE_DOES_NOT_ERASE_HISTORY",
-  "duplicate_cycle_record_count": 89,
+  "duplicate_cycle_record_count": 91,
   "keymaster_forge": {
     "cycle_count": 435,
     "query_grants_authority": false,
@@ -52,9 +52,9 @@
     },
     "url": "https://raw.githubusercontent.com/Hawkar-usls/Janus-Demiurge/janus/autonomous-keymaster-lockpick/janus_model/autonomous-keymaster/KEYMASTER_AUTONOMOUS_FORGE_LATEST.json"
   },
-  "new_cycle_record_count": 2,
-  "novel_cycle_record_count": 2,
-  "prior_record_count": 193,
+  "new_cycle_record_count": 0,
+  "novel_cycle_record_count": 0,
+  "prior_record_count": 195,
   "query_receipts": [
     {
       "crossref": {
@@ -62,8 +62,8 @@
         "status": "PASS"
       },
       "openalex": {
-        "error": "HTTPError:HTTP Error 429: Too Many Requests",
-        "status": "UNAVAILABLE"
+        "records": 0,
+        "status": "PASS"
       },
       "query": "three sheet disjunctive csp ep compact representation exact polynomial algorithm"
     },
@@ -135,9 +135,9 @@
       "unavailable_queries": 0
     },
     "openalex": {
-      "pass_queries": 5,
+      "pass_queries": 6,
       "records_retrieved": 35,
-      "unavailable_queries": 1
+      "unavailable_queries": 0
     }
   },
   "source_records_sha256": "6c60a75983b061cba94be052777be489a4ca03a4d9f55d2b6a0d40fff93b4a3c",
@@ -154,6 +154,6 @@
     "schema": "hawkar.topa.spider.receipt.v1",
     "status": "PASS"
   },
-  "status": "PASS_NOVEL_SOURCES_ADDED",
+  "status": "PASS_STALLED_NO_NOVEL_SOURCES",
   "targeted_query_count": 6
 }
